@@ -1,8 +1,8 @@
 {
-  "generatedAt": "2026-11-30T22:13:07.327Z",
+  "generatedAt": "2026-12-02T06:41:55.113Z",
   "short": {
     "maxDays": 7,
-    "strategy": "ensemble"
+    "strategy": "momentum"
   },
   "mid": {
     "maxDays": 21,
