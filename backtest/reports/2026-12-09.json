@@ -1,0 +1,947 @@
+{
+  "date": "2026-12-09",
+  "generatedAt": "2026-12-09T23:57:37.155Z",
+  "durationMs": 9797,
+  "config": {
+    "horizons": [
+      7,
+      14,
+      30
+    ],
+    "samples": 300,
+    "maxWindows": 45,
+    "historyDays": 200,
+    "switchMargin": 3
+  },
+  "dataSummary": {
+    "total": 14,
+    "fetched": 14,
+    "cryptocompare": 0,
+    "binance": 14,
+    "failed": []
+  },
+  "coins": [
+    {
+      "symbol": "BTC",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "ETH",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "SOL",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "BNB",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "XRP",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "SUI",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "AVAX",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "LINK",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "INJ",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "OP",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "ARB",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "DOGE",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "TIA",
+      "source": "coinbase",
+      "candles": 200
+    },
+    {
+      "symbol": "APT",
+      "source": "coinbase",
+      "candles": 200
+    }
+  ],
+  "strategies": [
+    {
+      "key": "gbm_normal",
+      "label": "GBM (normal)",
+      "baseline": false
+    },
+    {
+      "key": "gbm_t",
+      "label": "GBM + Student-t",
+      "baseline": false
+    },
+    {
+      "key": "bootstrap_iid",
+      "label": "Bootstrap (IID)",
+      "baseline": false
+    },
+    {
+      "key": "block_boot",
+      "label": "Block bootstrap",
+      "baseline": false
+    },
+    {
+      "key": "ou",
+      "label": "Mean-reversion (OU)",
+      "baseline": false
+    },
+    {
+      "key": "momentum",
+      "label": "Momentum",
+      "baseline": false
+    },
+    {
+      "key": "ewma_t_zero",
+      "label": "EWMA vol, zero drift (t)",
+      "baseline": false
+    },
+    {
+      "key": "garch",
+      "label": "GARCH(1,1)-lite",
+      "baseline": false
+    },
+    {
+      "key": "ensemble",
+      "label": "Ensemble (GBM-t + bootstraps)",
+      "baseline": false
+    },
+    {
+      "key": "live_engine",
+      "label": "Shipped engine (forecast.js)",
+      "baseline": true
+    }
+  ],
+  "ranking": {
+    "7": [
+      {
+        "key": "ensemble",
+        "label": "Ensemble (GBM-t + bootstraps)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 53.6,
+        "cov80": 80.3,
+        "cov90": 86.7,
+        "meanPit": 0.475,
+        "dirAccuracy": 57.9,
+        "sharpness": 0.239,
+        "score": 16.8
+      },
+      {
+        "key": "garch",
+        "label": "GARCH(1,1)-lite",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 51.7,
+        "cov80": 79,
+        "cov90": 85.7,
+        "meanPit": 0.476,
+        "dirAccuracy": 50.4,
+        "sharpness": 0.232,
+        "score": 17.7
+      },
+      {
+        "key": "block_boot",
+        "label": "Block bootstrap",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 51.4,
+        "cov80": 78.4,
+        "cov90": 86.9,
+        "meanPit": 0.463,
+        "dirAccuracy": 58,
+        "sharpness": 0.239,
+        "score": 18.2
+      },
+      {
+        "key": "gbm_normal",
+        "label": "GBM (normal)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 55.3,
+        "cov80": 80.3,
+        "cov90": 86.1,
+        "meanPit": 0.479,
+        "dirAccuracy": 54.1,
+        "sharpness": 0.25,
+        "score": 18.3
+      },
+      {
+        "key": "gbm_t",
+        "label": "GBM + Student-t",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 54.7,
+        "cov80": 79.6,
+        "cov90": 86,
+        "meanPit": 0.487,
+        "dirAccuracy": 51.3,
+        "sharpness": 0.242,
+        "score": 18.5
+      },
+      {
+        "key": "momentum",
+        "label": "Momentum",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 53.4,
+        "cov80": 81.6,
+        "cov90": 87.6,
+        "meanPit": 0.478,
+        "dirAccuracy": 59.3,
+        "sharpness": 0.251,
+        "score": 18.9
+      },
+      {
+        "key": "bootstrap_iid",
+        "label": "Bootstrap (IID)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 55.4,
+        "cov80": 79.9,
+        "cov90": 86.4,
+        "meanPit": 0.469,
+        "dirAccuracy": 57.7,
+        "sharpness": 0.237,
+        "score": 19.6
+      },
+      {
+        "key": "ewma_t_zero",
+        "label": "EWMA vol, zero drift (t)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 56.7,
+        "cov80": 80.6,
+        "cov90": 86.6,
+        "meanPit": 0.47,
+        "dirAccuracy": 55.4,
+        "sharpness": 0.242,
+        "score": 21.4
+      },
+      {
+        "key": "live_engine",
+        "label": "Shipped engine (forecast.js)",
+        "baseline": true,
+        "coins": 14,
+        "windows": 1036,
+        "cov50": 61.2,
+        "cov80": 84,
+        "cov90": 89.5,
+        "meanPit": 0.465,
+        "dirAccuracy": 51.5,
+        "sharpness": null,
+        "score": 24.9
+      },
+      {
+        "key": "ou",
+        "label": "Mean-reversion (OU)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 700,
+        "cov50": 49.3,
+        "cov80": 72.7,
+        "cov90": 80.4,
+        "meanPit": 0.482,
+        "dirAccuracy": 51.6,
+        "sharpness": 0.206,
+        "score": 31
+      }
+    ],
+    "14": [
+      {
+        "key": "live_engine",
+        "label": "Shipped engine (forecast.js)",
+        "baseline": true,
+        "coins": 14,
+        "windows": 994,
+        "cov50": 58.2,
+        "cov80": 83.1,
+        "cov90": 89.4,
+        "meanPit": 0.491,
+        "dirAccuracy": 47.2,
+        "sharpness": null,
+        "score": 22.8
+      },
+      {
+        "key": "ensemble",
+        "label": "Ensemble (GBM-t + bootstraps)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 49.2,
+        "cov80": 75.2,
+        "cov90": 83.9,
+        "meanPit": 0.478,
+        "dirAccuracy": 51.5,
+        "sharpness": 0.345,
+        "score": 24.2
+      },
+      {
+        "key": "momentum",
+        "label": "Momentum",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 51.8,
+        "cov80": 78.1,
+        "cov90": 86.3,
+        "meanPit": 0.482,
+        "dirAccuracy": 61.6,
+        "sharpness": 0.363,
+        "score": 24.2
+      },
+      {
+        "key": "gbm_t",
+        "label": "GBM + Student-t",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 48.5,
+        "cov80": 75.2,
+        "cov90": 84,
+        "meanPit": 0.493,
+        "dirAccuracy": 52.4,
+        "sharpness": 0.342,
+        "score": 24.4
+      },
+      {
+        "key": "ewma_t_zero",
+        "label": "EWMA vol, zero drift (t)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 50.2,
+        "cov80": 76.3,
+        "cov90": 85,
+        "meanPit": 0.471,
+        "dirAccuracy": 56.4,
+        "sharpness": 0.343,
+        "score": 24.5
+      },
+      {
+        "key": "gbm_normal",
+        "label": "GBM (normal)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 52,
+        "cov80": 76.9,
+        "cov90": 84,
+        "meanPit": 0.496,
+        "dirAccuracy": 53.3,
+        "sharpness": 0.357,
+        "score": 24.7
+      },
+      {
+        "key": "block_boot",
+        "label": "Block bootstrap",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 47.1,
+        "cov80": 73.9,
+        "cov90": 83.4,
+        "meanPit": 0.467,
+        "dirAccuracy": 55.8,
+        "sharpness": 0.351,
+        "score": 24.9
+      },
+      {
+        "key": "garch",
+        "label": "GARCH(1,1)-lite",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 46.7,
+        "cov80": 74.6,
+        "cov90": 83.7,
+        "meanPit": 0.488,
+        "dirAccuracy": 54.4,
+        "sharpness": 0.328,
+        "score": 25.7
+      },
+      {
+        "key": "bootstrap_iid",
+        "label": "Bootstrap (IID)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 47.6,
+        "cov80": 73.7,
+        "cov90": 84.2,
+        "meanPit": 0.466,
+        "dirAccuracy": 48.3,
+        "sharpness": 0.334,
+        "score": 27.2
+      },
+      {
+        "key": "ou",
+        "label": "Mean-reversion (OU)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 658,
+        "cov50": 35.1,
+        "cov80": 60.8,
+        "cov90": 70.2,
+        "meanPit": 0.499,
+        "dirAccuracy": 55.6,
+        "sharpness": 0.258,
+        "score": 61.2
+      }
+    ],
+    "30": [
+      {
+        "key": "live_engine",
+        "label": "Shipped engine (forecast.js)",
+        "baseline": true,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 41.7,
+        "cov80": 73,
+        "cov90": 83.9,
+        "meanPit": 0.532,
+        "dirAccuracy": 34.6,
+        "sharpness": null,
+        "score": 44.6
+      },
+      {
+        "key": "ensemble",
+        "label": "Ensemble (GBM-t + bootstraps)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 34.4,
+        "cov80": 63.2,
+        "cov90": 79,
+        "meanPit": 0.524,
+        "dirAccuracy": 38.8,
+        "sharpness": 0.603,
+        "score": 54.5
+      },
+      {
+        "key": "momentum",
+        "label": "Momentum",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 32.5,
+        "cov80": 59.3,
+        "cov90": 72.7,
+        "meanPit": 0.476,
+        "dirAccuracy": 57.6,
+        "sharpness": 0.549,
+        "score": 65.1
+      },
+      {
+        "key": "ewma_t_zero",
+        "label": "EWMA vol, zero drift (t)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 35,
+        "cov80": 59.1,
+        "cov90": 70.2,
+        "meanPit": 0.523,
+        "dirAccuracy": 51.7,
+        "sharpness": 0.494,
+        "score": 65.1
+      },
+      {
+        "key": "block_boot",
+        "label": "Block bootstrap",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 28.7,
+        "cov80": 52.9,
+        "cov90": 67.5,
+        "meanPit": 0.514,
+        "dirAccuracy": 40.6,
+        "sharpness": 0.526,
+        "score": 76.2
+      },
+      {
+        "key": "gbm_normal",
+        "label": "GBM (normal)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 30.8,
+        "cov80": 54.9,
+        "cov90": 68,
+        "meanPit": 0.548,
+        "dirAccuracy": 39.8,
+        "sharpness": 0.502,
+        "score": 77.5
+      },
+      {
+        "key": "bootstrap_iid",
+        "label": "Bootstrap (IID)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 27.8,
+        "cov80": 52.5,
+        "cov90": 67.7,
+        "meanPit": 0.513,
+        "dirAccuracy": 34.9,
+        "sharpness": 0.488,
+        "score": 78
+      },
+      {
+        "key": "gbm_t",
+        "label": "GBM + Student-t",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 31.1,
+        "cov80": 54.4,
+        "cov90": 66.8,
+        "meanPit": 0.543,
+        "dirAccuracy": 43.2,
+        "sharpness": 0.491,
+        "score": 78.3
+      },
+      {
+        "key": "garch",
+        "label": "GARCH(1,1)-lite",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 27.7,
+        "cov80": 53.2,
+        "cov90": 66.7,
+        "meanPit": 0.539,
+        "dirAccuracy": 42.1,
+        "sharpness": 0.463,
+        "score": 81.8
+      },
+      {
+        "key": "ou",
+        "label": "Mean-reversion (OU)",
+        "baseline": false,
+        "coins": 14,
+        "windows": 882,
+        "cov50": 21.4,
+        "cov80": 37.3,
+        "cov90": 48.6,
+        "meanPit": 0.561,
+        "dirAccuracy": 55.3,
+        "sharpness": 0.344,
+        "score": 124.9
+      }
+    ]
+  },
+  "overall": [
+    {
+      "key": "live_engine",
+      "label": "Shipped engine (forecast.js)",
+      "baseline": true,
+      "meanScore": 30.7
+    },
+    {
+      "key": "ensemble",
+      "label": "Ensemble (GBM-t + bootstraps)",
+      "baseline": false,
+      "meanScore": 31.8
+    },
+    {
+      "key": "momentum",
+      "label": "Momentum",
+      "baseline": false,
+      "meanScore": 36.1
+    },
+    {
+      "key": "ewma_t_zero",
+      "label": "EWMA vol, zero drift (t)",
+      "baseline": false,
+      "meanScore": 37
+    },
+    {
+      "key": "block_boot",
+      "label": "Block bootstrap",
+      "baseline": false,
+      "meanScore": 39.8
+    },
+    {
+      "key": "gbm_normal",
+      "label": "GBM (normal)",
+      "baseline": false,
+      "meanScore": 40.2
+    },
+    {
+      "key": "gbm_t",
+      "label": "GBM + Student-t",
+      "baseline": false,
+      "meanScore": 40.4
+    },
+    {
+      "key": "bootstrap_iid",
+      "label": "Bootstrap (IID)",
+      "baseline": false,
+      "meanScore": 41.6
+    },
+    {
+      "key": "garch",
+      "label": "GARCH(1,1)-lite",
+      "baseline": false,
+      "meanScore": 41.7
+    },
+    {
+      "key": "ou",
+      "label": "Mean-reversion (OU)",
+      "baseline": false,
+      "meanScore": 72.4
+    }
+  ],
+  "best": {
+    "overall": "live_engine",
+    "byHorizon": {
+      "7": "ensemble",
+      "14": "live_engine",
+      "30": "live_engine"
+    }
+  },
+  "recommendation": {
+    "action": "keep",
+    "strategy": "live_engine",
+    "reason": "Shipped engine is already the best-calibrated overall."
+  },
+  "winnerPerCoin": {
+    "BTC": {
+      "7": {
+        "cov80": 82,
+        "meanPit": 0.46,
+        "dir": 53,
+        "score": 31.8
+      },
+      "14": {
+        "cov80": 76,
+        "meanPit": 0.47,
+        "dir": 39,
+        "score": 24.3
+      },
+      "30": {
+        "cov80": 57,
+        "meanPit": 0.52,
+        "dir": 33,
+        "score": 62.6
+      }
+    },
+    "ETH": {
+      "7": {
+        "cov80": 82,
+        "meanPit": 0.43,
+        "dir": 46,
+        "score": 33.5
+      },
+      "14": {
+        "cov80": 77,
+        "meanPit": 0.44,
+        "dir": 41,
+        "score": 24.7
+      },
+      "30": {
+        "cov80": 57,
+        "meanPit": 0.46,
+        "dir": 21,
+        "score": 64.1
+      }
+    },
+    "SOL": {
+      "7": {
+        "cov80": 78,
+        "meanPit": 0.43,
+        "dir": 49,
+        "score": 22.5
+      },
+      "14": {
+        "cov80": 77,
+        "meanPit": 0.45,
+        "dir": 44,
+        "score": 20.4
+      },
+      "30": {
+        "cov80": 54,
+        "meanPit": 0.48,
+        "dir": 30,
+        "score": 61.6
+      }
+    },
+    "BNB": {
+      "7": {
+        "cov80": 81,
+        "meanPit": 0.48,
+        "dir": 47,
+        "score": 14.9
+      },
+      "14": {
+        "cov80": 75,
+        "meanPit": 0.5,
+        "dir": 37,
+        "score": 13
+      },
+      "30": {
+        "cov80": 59,
+        "meanPit": 0.52,
+        "dir": 19,
+        "score": 57.9
+      }
+    },
+    "XRP": {
+      "7": {
+        "cov80": 84,
+        "meanPit": 0.43,
+        "dir": 59,
+        "score": 39.6
+      },
+      "14": {
+        "cov80": 80,
+        "meanPit": 0.44,
+        "dir": 58,
+        "score": 27.4
+      },
+      "30": {
+        "cov80": 65,
+        "meanPit": 0.49,
+        "dir": 48,
+        "score": 37.2
+      }
+    },
+    "SUI": {
+      "7": {
+        "cov80": 85,
+        "meanPit": 0.48,
+        "dir": 57,
+        "score": 16.8
+      },
+      "14": {
+        "cov80": 82,
+        "meanPit": 0.52,
+        "dir": 56,
+        "score": 21.3
+      },
+      "30": {
+        "cov80": 81,
+        "meanPit": 0.59,
+        "dir": 38,
+        "score": 44.9
+      }
+    },
+    "AVAX": {
+      "7": {
+        "cov80": 85,
+        "meanPit": 0.5,
+        "dir": 54,
+        "score": 24.5
+      },
+      "14": {
+        "cov80": 82,
+        "meanPit": 0.53,
+        "dir": 39,
+        "score": 20.3
+      },
+      "30": {
+        "cov80": 68,
+        "meanPit": 0.6,
+        "dir": 25,
+        "score": 58
+      }
+    },
+    "LINK": {
+      "7": {
+        "cov80": 85,
+        "meanPit": 0.48,
+        "dir": 36,
+        "score": 19.4
+      },
+      "14": {
+        "cov80": 83,
+        "meanPit": 0.49,
+        "dir": 38,
+        "score": 13.1
+      },
+      "30": {
+        "cov80": 78,
+        "meanPit": 0.53,
+        "dir": 27,
+        "score": 30.2
+      }
+    },
+    "INJ": {
+      "7": {
+        "cov80": 84,
+        "meanPit": 0.47,
+        "dir": 34,
+        "score": 21.8
+      },
+      "14": {
+        "cov80": 93,
+        "meanPit": 0.51,
+        "dir": 44,
+        "score": 35.4
+      },
+      "30": {
+        "cov80": 89,
+        "meanPit": 0.54,
+        "dir": 44,
+        "score": 42.4
+      }
+    },
+    "OP": {
+      "7": {
+        "cov80": 88,
+        "meanPit": 0.47,
+        "dir": 58,
+        "score": 29.1
+      },
+      "14": {
+        "cov80": 92,
+        "meanPit": 0.5,
+        "dir": 52,
+        "score": 37.8
+      },
+      "30": {
+        "cov80": 95,
+        "meanPit": 0.54,
+        "dir": 30,
+        "score": 40.9
+      }
+    },
+    "ARB": {
+      "7": {
+        "cov80": 85,
+        "meanPit": 0.46,
+        "dir": 47,
+        "score": 31.1
+      },
+      "14": {
+        "cov80": 80,
+        "meanPit": 0.5,
+        "dir": 32,
+        "score": 15.4
+      },
+      "30": {
+        "cov80": 73,
+        "meanPit": 0.54,
+        "dir": 24,
+        "score": 31.4
+      }
+    },
+    "DOGE": {
+      "7": {
+        "cov80": 82,
+        "meanPit": 0.48,
+        "dir": 70,
+        "score": 27
+      },
+      "14": {
+        "cov80": 86,
+        "meanPit": 0.5,
+        "dir": 66,
+        "score": 18.1
+      },
+      "30": {
+        "cov80": 70,
+        "meanPit": 0.53,
+        "dir": 60,
+        "score": 26.6
+      }
+    },
+    "TIA": {
+      "7": {
+        "cov80": 89,
+        "meanPit": 0.46,
+        "dir": 50,
+        "score": 22.6
+      },
+      "14": {
+        "cov80": 94,
+        "meanPit": 0.49,
+        "dir": 51,
+        "score": 28.2
+      },
+      "30": {
+        "cov80": 97,
+        "meanPit": 0.54,
+        "dir": 25,
+        "score": 36.3
+      }
+    },
+    "APT": {
+      "7": {
+        "cov80": 84,
+        "meanPit": 0.48,
+        "dir": 61,
+        "score": 13.2
+      },
+      "14": {
+        "cov80": 86,
+        "meanPit": 0.52,
+        "dir": 63,
+        "score": 19.8
+      },
+      "30": {
+        "cov80": 79,
+        "meanPit": 0.56,
+        "dir": 59,
+        "score": 30.1
+      }
+    }
+  },
+  "routing": {
+    "generatedAt": "2026-12-09T23:57:37.155Z",
+    "short": {
+      "maxDays": 7,
+      "strategy": "ensemble"
+    },
+    "mid": {
+      "maxDays": 21,
+      "strategy": "live_engine"
+    },
+    "long": {
+      "maxDays": 9999,
+      "strategy": "live_engine"
+    }
+  }
+}
