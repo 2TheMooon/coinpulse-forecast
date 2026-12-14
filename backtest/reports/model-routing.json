@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-13T01:00:24.650Z",
+  "generatedAt": "2026-12-14T00:40:34.804Z",
   "short": {
     "maxDays": 7,
-    "strategy": "gbm_t"
+    "strategy": "momentum"
   },
   "mid": {
     "maxDays": 21,
-    "strategy": "live_engine"
+    "strategy": "momentum"
   },
   "long": {
     "maxDays": 9999,
