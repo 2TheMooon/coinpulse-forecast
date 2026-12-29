@@ -1,12 +1,12 @@
-# CoinPulse Strategy Tournament — 2026-12-28
+# CoinPulse Strategy Tournament — 2026-12-29
 
-_Generated 2026-12-28T19:54:08.401Z · 14 coins · 300 samples/window · 11.6s_
+_Generated 2026-12-29T17:01:13.743Z · 14 coins · 300 samples/window · 9.5s_
 
 ## 🏆 Recommendation: **KEEP → `live_engine`**
 
 > Shipped engine is already the best-calibrated overall.
 
-Overall best: **live_engine** · by horizon: 7d→`momentum` · 14d→`live_engine` · 30d→`live_engine`
+Overall best: **live_engine** · by horizon: 7d→`momentum` · 14d→`momentum` · 30d→`live_engine`
 
 > Calibration target: 80% band contains ~80% of realized prices, mean PIT ~0.50.
 > `score` = |cov50−50| + |cov80−80| + |cov90−90| + 200·|PIT−0.5|  (lower = better).
@@ -15,79 +15,79 @@ Overall best: **live_engine** · by horizon: 7d→`momentum` · 14d→`live_engi
 
 | Rank | Strategy | mean score |
 |---|---|---|
-| 1 | Shipped engine (forecast.js) _(shipped)_ | 35.8 |
-| 2 | Momentum | 40.7 |
-| 3 | EWMA vol, zero drift (t) | 45.0 |
-| 4 | GBM (normal) | 50.4 |
-| 5 | GBM + Student-t | 51.1 |
-| 6 | Ensemble (GBM-t + bootstraps) | 53.1 |
-| 7 | GARCH(1,1)-lite | 59.6 |
-| 8 | Bootstrap (IID) | 68.0 |
-| 9 | Block bootstrap | 69.6 |
-| 10 | Mean-reversion (OU) | 107.0 |
+| 1 | Shipped engine (forecast.js) _(shipped)_ | 36.0 |
+| 2 | Momentum | 36.6 |
+| 3 | EWMA vol, zero drift (t) | 43.3 |
+| 4 | GBM (normal) | 46.9 |
+| 5 | Ensemble (GBM-t + bootstraps) | 47.9 |
+| 6 | GBM + Student-t | 49.5 |
+| 7 | GARCH(1,1)-lite | 55.1 |
+| 8 | Bootstrap (IID) | 63.0 |
+| 9 | Block bootstrap | 65.8 |
+| 10 | Mean-reversion (OU) | 101.0 |
 
 ## 7-day horizon
 
 | Rank | Strategy | cov50 | cov80 | cov90 | mean PIT | dir % | width | score |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Momentum | 48 | **76** | 86 | 0.47 | 62 | 26% | 19.3 |
-| 2 | EWMA vol, zero drift (t) | 52 | **78** | 85 | 0.45 | 57 | 25% | 21.7 |
-| 3 | GBM + Student-t | 49 | **77** | 85 | 0.44 | 49 | 26% | 25.7 |
-| 4 | Shipped engine (forecast.js) _(shipped)_ | 62 | **84** | 90 | 0.46 | 39 | — | 26.0 |
-| 5 | GBM (normal) | 52 | **78** | 84 | 0.44 | 50 | 27% | 27.6 |
-| 6 | GARCH(1,1)-lite | 45 | **75** | 84 | 0.43 | 41 | 24% | 31.7 |
-| 7 | Ensemble (GBM-t + bootstraps) | 45 | **75** | 83 | 0.44 | 57 | 24% | 32.0 |
-| 8 | Bootstrap (IID) | 43 | **72** | 82 | 0.43 | 51 | 23% | 38.4 |
-| 9 | Block bootstrap | 42 | **71** | 80 | 0.44 | 55 | 23% | 39.6 |
-| 10 | Mean-reversion (OU) | 38 | **62** | 71 | 0.45 | 44 | 21% | 62.7 |
+| 1 | Momentum | 49 | **77** | 84 | 0.50 | 61 | 26% | 17.1 |
+| 2 | EWMA vol, zero drift (t) | 53 | **76** | 83 | 0.47 | 55 | 26% | 20.8 |
+| 3 | GBM (normal) | 53 | **77** | 84 | 0.46 | 51 | 27% | 21.7 |
+| 4 | GBM + Student-t | 52 | **76** | 82 | 0.47 | 51 | 26% | 22.7 |
+| 5 | Shipped engine (forecast.js) _(shipped)_ | 58 | **83** | 89 | 0.44 | 42 | — | 25.8 |
+| 6 | GARCH(1,1)-lite | 49 | **74** | 82 | 0.46 | 41 | 24% | 27.2 |
+| 7 | Ensemble (GBM-t + bootstraps) | 50 | **74** | 81 | 0.46 | 52 | 24% | 27.3 |
+| 8 | Bootstrap (IID) | 48 | **73** | 81 | 0.45 | 49 | 23% | 31.3 |
+| 9 | Block bootstrap | 45 | **70** | 80 | 0.46 | 57 | 23% | 34.9 |
+| 10 | Mean-reversion (OU) | 40 | **63** | 71 | 0.47 | 44 | 21% | 57.9 |
 
 ## 14-day horizon
 
 | Rank | Strategy | cov50 | cov80 | cov90 | mean PIT | dir % | width | score |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Shipped engine (forecast.js) _(shipped)_ | 54 | **81** | 87 | 0.45 | 40 | — | 31.6 |
-| 2 | Momentum | 45 | **72** | 82 | 0.48 | 62 | 38% | 32.9 |
-| 3 | EWMA vol, zero drift (t) | 43 | **70** | 81 | 0.46 | 61 | 36% | 38.6 |
-| 4 | GBM (normal) | 44 | **71** | 80 | 0.45 | 50 | 38% | 41.5 |
-| 5 | GBM + Student-t | 42 | **69** | 80 | 0.44 | 51 | 36% | 43.7 |
-| 6 | GARCH(1,1)-lite | 38 | **66** | 79 | 0.44 | 51 | 34% | 50.6 |
-| 7 | Ensemble (GBM-t + bootstraps) | 37 | **65** | 78 | 0.44 | 51 | 34% | 53.3 |
-| 8 | Bootstrap (IID) | 37 | **66** | 76 | 0.42 | 46 | 33% | 56.7 |
-| 9 | Block bootstrap | 37 | **63** | 74 | 0.43 | 62 | 34% | 59.6 |
-| 10 | Mean-reversion (OU) | 23 | **49** | 59 | 0.44 | 40 | 27% | 101.4 |
+| 1 | Momentum | 46 | **75** | 83 | 0.52 | 61 | 37% | 28.7 |
+| 2 | Shipped engine (forecast.js) _(shipped)_ | 54 | **81** | 89 | 0.45 | 40 | — | 30.1 |
+| 3 | EWMA vol, zero drift (t) | 47 | **71** | 80 | 0.48 | 60 | 36% | 33.3 |
+| 4 | GBM (normal) | 49 | **71** | 80 | 0.47 | 47 | 38% | 35.0 |
+| 5 | GBM + Student-t | 47 | **69** | 79 | 0.47 | 49 | 36% | 37.8 |
+| 6 | GARCH(1,1)-lite | 44 | **67** | 79 | 0.47 | 47 | 34% | 40.7 |
+| 7 | Ensemble (GBM-t + bootstraps) | 42 | **67** | 77 | 0.47 | 47 | 34% | 43.0 |
+| 8 | Bootstrap (IID) | 41 | **68** | 78 | 0.45 | 42 | 33% | 45.1 |
+| 9 | Block bootstrap | 42 | **65** | 74 | 0.46 | 57 | 34% | 48.7 |
+| 10 | Mean-reversion (OU) | 28 | **50** | 61 | 0.47 | 42 | 29% | 90.9 |
 
 ## 30-day horizon
 
 | Rank | Strategy | cov50 | cov80 | cov90 | mean PIT | dir % | width | score |
 |---|---|---|---|---|---|---|---|---|
-| 1 | Shipped engine (forecast.js) _(shipped)_ | 39 | **72** | 86 | 0.44 | 37 | — | 49.8 |
-| 2 | Momentum | 31 | **59** | 73 | 0.49 | 66 | 55% | 69.9 |
-| 3 | Ensemble (GBM-t + bootstraps) | 28 | **58** | 73 | 0.44 | 43 | 61% | 73.9 |
-| 4 | EWMA vol, zero drift (t) | 29 | **58** | 70 | 0.47 | 57 | 52% | 74.7 |
-| 5 | GBM (normal) | 28 | **55** | 67 | 0.45 | 45 | 54% | 82.1 |
-| 6 | GBM + Student-t | 28 | **54** | 66 | 0.45 | 45 | 53% | 83.9 |
-| 7 | GARCH(1,1)-lite | 23 | **49** | 64 | 0.44 | 44 | 48% | 96.4 |
-| 8 | Bootstrap (IID) | 24 | **45** | 59 | 0.42 | 39 | 49% | 108.7 |
-| 9 | Block bootstrap | 25 | **44** | 56 | 0.43 | 44 | 51% | 109.5 |
-| 10 | Mean-reversion (OU) | 13 | **27** | 36 | 0.45 | 42 | 162% | 156.9 |
+| 1 | Shipped engine (forecast.js) _(shipped)_ | 38 | **75** | 86 | 0.43 | 36 | — | 52.2 |
+| 2 | Momentum | 35 | **60** | 74 | 0.48 | 65 | 55% | 64.0 |
+| 3 | Ensemble (GBM-t + bootstraps) | 30 | **57** | 75 | 0.43 | 44 | 61% | 73.5 |
+| 4 | EWMA vol, zero drift (t) | 30 | **57** | 70 | 0.46 | 59 | 52% | 75.7 |
+| 5 | GBM (normal) | 28 | **53** | 69 | 0.45 | 45 | 54% | 84.2 |
+| 6 | GBM + Student-t | 27 | **53** | 67 | 0.44 | 45 | 53% | 88.0 |
+| 7 | GARCH(1,1)-lite | 23 | **49** | 65 | 0.43 | 44 | 48% | 97.4 |
+| 8 | Bootstrap (IID) | 21 | **45** | 59 | 0.41 | 40 | 49% | 112.5 |
+| 9 | Block bootstrap | 23 | **43** | 56 | 0.42 | 46 | 51% | 113.7 |
+| 10 | Mean-reversion (OU) | 14 | **27** | 38 | 0.45 | 40 | 126% | 154.3 |
 
 ## Winner consistency — `live_engine` per coin (cov80 / PIT / dir / score)
 
 | Coin | 7d | 14d | 30d |
 |---|---|---|---|
-| BTC | 80% / 0.43 / 36% / 34.9 | 69% / 0.4 / 38% / 53.7 | 51% / 0.38 / 46% / 98.1 |
-| ETH | 84% / 0.41 / 38% / 38.1 | 72% / 0.38 / 37% / 39.4 | 56% / 0.35 / 44% / 84.5 |
-| SOL | 78% / 0.43 / 41% / 26.8 | 68% / 0.4 / 39% / 51.8 | 49% / 0.38 / 43% / 95.1 |
-| BNB | 80% / 0.47 / 42% / 16.2 | 66% / 0.44 / 42% / 39.3 | 57% / 0.4 / 38% / 81.7 |
-| XRP | 84% / 0.43 / 43% / 31.5 | 79% / 0.4 / 37% / 34 | 60% / 0.4 / 38% / 67.9 |
-| SUI | 91% / 0.47 / 28% / 27.1 | 85% / 0.47 / 39% / 20.6 | 87% / 0.48 / 25% / 38.7 |
-| AVAX | 88% / 0.46 / 30% / 38.9 | 83% / 0.47 / 34% / 12.2 | 81% / 0.48 / 29% / 28.2 |
-| LINK | 85% / 0.48 / 39% / 10.7 | 82% / 0.44 / 41% / 19.4 | 76% / 0.41 / 43% / 32.8 |
-| INJ | 85% / 0.5 / 31% / 25.1 | 93% / 0.5 / 35% / 31.2 | 83% / 0.51 / 27% / 17.8 |
-| OP | 86% / 0.49 / 41% / 28.7 | 93% / 0.49 / 39% / 43.2 | 97% / 0.48 / 30% / 30.9 |
-| ARB | 82% / 0.47 / 38% / 15.9 | 80% / 0.48 / 37% / 12.6 | 73% / 0.48 / 24% / 34.3 |
-| DOGE | 82% / 0.47 / 47% / 23.3 | 79% / 0.46 / 51% / 23.1 | 67% / 0.44 / 49% / 35 |
-| TIA | 85% / 0.48 / 35% / 23.6 | 93% / 0.47 / 44% / 27.7 | 94% / 0.47 / 44% / 30.1 |
-| APT | 84% / 0.47 / 51% / 22.9 | 89% / 0.46 / 51% / 34.2 | 81% / 0.46 / 35% / 22.7 |
+| BTC | 82% / 0.42 / 39% / 29.2 | 70% / 0.39 / 38% / 45.7 | 52% / 0.37 / 44% / 101.8 |
+| ETH | 82% / 0.39 / 36% / 36.6 | 73% / 0.38 / 39% / 41.5 | 59% / 0.34 / 40% / 82.1 |
+| SOL | 77% / 0.41 / 43% / 27.2 | 65% / 0.4 / 39% / 51.2 | 51% / 0.37 / 41% / 101.6 |
+| BNB | 80% / 0.46 / 45% / 23.3 | 70% / 0.44 / 45% / 32.7 | 57% / 0.39 / 37% / 79.8 |
+| XRP | 84% / 0.4 / 43% / 38.8 | 79% / 0.4 / 38% / 35.3 | 63% / 0.39 / 33% / 62 |
+| SUI | 84% / 0.45 / 38% / 19.2 | 86% / 0.47 / 34% / 24.2 | 90% / 0.48 / 24% / 35 |
+| AVAX | 85% / 0.45 / 39% / 26.9 | 82% / 0.47 / 34% / 18.2 | 86% / 0.48 / 32% / 34.4 |
+| LINK | 82% / 0.45 / 41% / 17.8 | 83% / 0.44 / 35% / 20 | 84% / 0.4 / 41% / 41.8 |
+| INJ | 82% / 0.47 / 36% / 18.8 | 92% / 0.5 / 39% / 25.8 | 86% / 0.52 / 33% / 17.9 |
+| OP | 88% / 0.48 / 41% / 25.2 | 93% / 0.5 / 34% / 38.3 | 97% / 0.5 / 29% / 34.8 |
+| ARB | 85% / 0.45 / 43% / 28.9 | 82% / 0.48 / 35% / 11 | 73% / 0.48 / 24% / 29.9 |
+| DOGE | 81% / 0.46 / 51% / 28 | 83% / 0.46 / 48% / 20.8 | 68% / 0.43 / 56% / 36.9 |
+| TIA | 86% / 0.46 / 45% / 20.3 | 92% / 0.48 / 49% / 28.2 | 97% / 0.48 / 40% / 45.5 |
+| APT | 80% / 0.46 / 51% / 20.8 | 87% / 0.47 / 51% / 28.3 | 79% / 0.47 / 35% / 27.5 |
 
 Coins: BTC (coinbase), ETH (coinbase), SOL (coinbase), BNB (coinbase), XRP (coinbase), SUI (coinbase), AVAX (coinbase), LINK (coinbase), INJ (coinbase), OP (coinbase), ARB (coinbase), DOGE (coinbase), TIA (coinbase), APT (coinbase)
